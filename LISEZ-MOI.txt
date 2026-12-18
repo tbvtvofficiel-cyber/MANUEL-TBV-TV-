@@ -1,0 +1,6 @@
+MANUEL DE TBV TV — VERSION DE TEST
+Décompressez le ZIP en gardant index.html, app.js, style.css, cours/ et assets/ ensemble.
+Ouvrez index.html dans Chrome. Pour charger les fichiers JSON, certains navigateurs bloquent fetch() en ouverture directe file://. Si les leçons ne se chargent pas, utilisez un serveur local ou publiez le dossier sur GitHub Pages.
+Pour remplacer les photos, placez les fichiers dans assets/ puis modifiez le chemin de l'image dans la fonction teamPage de app.js.
+Cette première version contient 17 domaines et 10 leçons structurées par domaine, avec exercices et corrections. Elle n'est pas encore l'équivalent de 200 pages entièrement rédigées par domaine : les chapitres doivent être enrichis progressivement et vérifiés avant diffusion comme manuel exhaustif.
+Les règles de monétisation changent selon les plateformes, les pays et l'éligibilité. Aucun revenu n'est garanti. Vérifiez toujours les conditions officielles.
