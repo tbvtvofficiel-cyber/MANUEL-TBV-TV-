@@ -1,0 +1,448 @@
+{
+  "slug": "entrepreneuriat",
+  "icon": "💼",
+  "title": "Entrepreneuriat et recherche de clients",
+  "description": "Formation progressive avec notions, méthodes, exemples et exercices pratiques sur téléphone Android et ordinateur.",
+  "lessons": [
+    {
+      "title": "Leçon 1 — Découvrir les bases",
+      "content": "Comprenez les objectifs, les mots essentiels et les usages de ce domaine. Identifiez le public auquel votre travail s’adresse.",
+      "steps": [
+        "Définissez le résultat attendu.",
+        "Préparez le matériel et les informations.",
+        "Suivez les étapes sans vous précipiter.",
+        "Vérifiez, corrigez et sauvegardez."
+      ],
+      "example": "Expliquez le domaine avec vos propres mots et donnez deux exemples.",
+      "exercise": "Expliquez le domaine avec vos propres mots et donnez deux exemples.",
+      "questions": [
+        {
+          "q": "Quel est le meilleur premier réflexe ?",
+          "opts": [
+            "Se précipiter",
+            "Définir l’objectif et préparer le travail",
+            "Copier sans comprendre"
+          ],
+          "a": 1,
+          "why": "La préparation évite des erreurs et clarifie le résultat attendu."
+        },
+        {
+          "q": "Que faire après une première réalisation ?",
+          "opts": [
+            "Vérifier et améliorer",
+            "Publier sans contrôle",
+            "Supprimer les originaux"
+          ],
+          "a": 0,
+          "why": "Le contrôle qualité est indispensable."
+        },
+        {
+          "q": "Comment progresser ?",
+          "opts": [
+            "Pratiquer et tenir compte des retours",
+            "Ne jamais essayer",
+            "Ignorer les erreurs"
+          ],
+          "a": 0,
+          "why": "La pratique et les retours font progresser."
+        }
+      ]
+    },
+    {
+      "title": "Leçon 2 — Préparer son matériel",
+      "content": "Vérifiez le téléphone ou l’ordinateur, la batterie, la mémoire, la connexion et les applications utiles.",
+      "steps": [
+        "Définissez le résultat attendu.",
+        "Préparez le matériel et les informations.",
+        "Suivez les étapes sans vous précipiter.",
+        "Vérifiez, corrigez et sauvegardez."
+      ],
+      "example": "Préparez une liste du matériel disponible et d’une solution de secours.",
+      "exercise": "Préparez une liste du matériel disponible et d’une solution de secours.",
+      "questions": [
+        {
+          "q": "Quel est le meilleur premier réflexe ?",
+          "opts": [
+            "Se précipiter",
+            "Définir l’objectif et préparer le travail",
+            "Copier sans comprendre"
+          ],
+          "a": 1,
+          "why": "La préparation évite des erreurs et clarifie le résultat attendu."
+        },
+        {
+          "q": "Que faire après une première réalisation ?",
+          "opts": [
+            "Vérifier et améliorer",
+            "Publier sans contrôle",
+            "Supprimer les originaux"
+          ],
+          "a": 0,
+          "why": "Le contrôle qualité est indispensable."
+        },
+        {
+          "q": "Comment progresser ?",
+          "opts": [
+            "Pratiquer et tenir compte des retours",
+            "Ne jamais essayer",
+            "Ignorer les erreurs"
+          ],
+          "a": 0,
+          "why": "La pratique et les retours font progresser."
+        }
+      ]
+    },
+    {
+      "title": "Leçon 3 — Reconnaître l’interface",
+      "content": "Repérez les menus, icônes, boutons, paramètres, options d’annulation et d’enregistrement.",
+      "steps": [
+        "Définissez le résultat attendu.",
+        "Préparez le matériel et les informations.",
+        "Suivez les étapes sans vous précipiter.",
+        "Vérifiez, corrigez et sauvegardez."
+      ],
+      "example": "Ouvrez l’application et identifiez cinq commandes utiles.",
+      "exercise": "Ouvrez l’application et identifiez cinq commandes utiles.",
+      "questions": [
+        {
+          "q": "Quel est le meilleur premier réflexe ?",
+          "opts": [
+            "Se précipiter",
+            "Définir l’objectif et préparer le travail",
+            "Copier sans comprendre"
+          ],
+          "a": 1,
+          "why": "La préparation évite des erreurs et clarifie le résultat attendu."
+        },
+        {
+          "q": "Que faire après une première réalisation ?",
+          "opts": [
+            "Vérifier et améliorer",
+            "Publier sans contrôle",
+            "Supprimer les originaux"
+          ],
+          "a": 0,
+          "why": "Le contrôle qualité est indispensable."
+        },
+        {
+          "q": "Comment progresser ?",
+          "opts": [
+            "Pratiquer et tenir compte des retours",
+            "Ne jamais essayer",
+            "Ignorer les erreurs"
+          ],
+          "a": 0,
+          "why": "La pratique et les retours font progresser."
+        }
+      ]
+    },
+    {
+      "title": "Leçon 4 — Apprendre la méthode",
+      "content": "Progressez étape par étape : observez un exemple, reproduisez-le, puis recommencez sans modèle.",
+      "steps": [
+        "Définissez le résultat attendu.",
+        "Préparez le matériel et les informations.",
+        "Suivez les étapes sans vous précipiter.",
+        "Vérifiez, corrigez et sauvegardez."
+      ],
+      "example": "Réalisez un premier exercice en suivant une procédure.",
+      "exercise": "Réalisez un premier exercice en suivant une procédure.",
+      "questions": [
+        {
+          "q": "Quel est le meilleur premier réflexe ?",
+          "opts": [
+            "Se précipiter",
+            "Définir l’objectif et préparer le travail",
+            "Copier sans comprendre"
+          ],
+          "a": 1,
+          "why": "La préparation évite des erreurs et clarifie le résultat attendu."
+        },
+        {
+          "q": "Que faire après une première réalisation ?",
+          "opts": [
+            "Vérifier et améliorer",
+            "Publier sans contrôle",
+            "Supprimer les originaux"
+          ],
+          "a": 0,
+          "why": "Le contrôle qualité est indispensable."
+        },
+        {
+          "q": "Comment progresser ?",
+          "opts": [
+            "Pratiquer et tenir compte des retours",
+            "Ne jamais essayer",
+            "Ignorer les erreurs"
+          ],
+          "a": 0,
+          "why": "La pratique et les retours font progresser."
+        }
+      ]
+    },
+    {
+      "title": "Leçon 5 — Organiser son travail",
+      "content": "Nommez clairement vos fichiers, classez-les par projet et date, gardez une copie de sauvegarde.",
+      "steps": [
+        "Définissez le résultat attendu.",
+        "Préparez le matériel et les informations.",
+        "Suivez les étapes sans vous précipiter.",
+        "Vérifiez, corrigez et sauvegardez."
+      ],
+      "example": "Créez des dossiers pour un projet fictif.",
+      "exercise": "Créez des dossiers pour un projet fictif.",
+      "questions": [
+        {
+          "q": "Quel est le meilleur premier réflexe ?",
+          "opts": [
+            "Se précipiter",
+            "Définir l’objectif et préparer le travail",
+            "Copier sans comprendre"
+          ],
+          "a": 1,
+          "why": "La préparation évite des erreurs et clarifie le résultat attendu."
+        },
+        {
+          "q": "Que faire après une première réalisation ?",
+          "opts": [
+            "Vérifier et améliorer",
+            "Publier sans contrôle",
+            "Supprimer les originaux"
+          ],
+          "a": 0,
+          "why": "Le contrôle qualité est indispensable."
+        },
+        {
+          "q": "Comment progresser ?",
+          "opts": [
+            "Pratiquer et tenir compte des retours",
+            "Ne jamais essayer",
+            "Ignorer les erreurs"
+          ],
+          "a": 0,
+          "why": "La pratique et les retours font progresser."
+        }
+      ]
+    },
+    {
+      "title": "Leçon 6 — Réaliser un projet",
+      "content": "Définissez le besoin, le public, le format, le délai et les critères de réussite avant de commencer.",
+      "steps": [
+        "Définissez le résultat attendu.",
+        "Préparez le matériel et les informations.",
+        "Suivez les étapes sans vous précipiter.",
+        "Vérifiez, corrigez et sauvegardez."
+      ],
+      "example": "Réalisez un petit projet sur téléphone ou ordinateur.",
+      "exercise": "Réalisez un petit projet sur téléphone ou ordinateur.",
+      "questions": [
+        {
+          "q": "Quel est le meilleur premier réflexe ?",
+          "opts": [
+            "Se précipiter",
+            "Définir l’objectif et préparer le travail",
+            "Copier sans comprendre"
+          ],
+          "a": 1,
+          "why": "La préparation évite des erreurs et clarifie le résultat attendu."
+        },
+        {
+          "q": "Que faire après une première réalisation ?",
+          "opts": [
+            "Vérifier et améliorer",
+            "Publier sans contrôle",
+            "Supprimer les originaux"
+          ],
+          "a": 0,
+          "why": "Le contrôle qualité est indispensable."
+        },
+        {
+          "q": "Comment progresser ?",
+          "opts": [
+            "Pratiquer et tenir compte des retours",
+            "Ne jamais essayer",
+            "Ignorer les erreurs"
+          ],
+          "a": 0,
+          "why": "La pratique et les retours font progresser."
+        }
+      ]
+    },
+    {
+      "title": "Leçon 7 — Améliorer la qualité",
+      "content": "Contrôlez l’exactitude, la lisibilité, le son ou l’image et demandez un avis précis.",
+      "steps": [
+        "Définissez le résultat attendu.",
+        "Préparez le matériel et les informations.",
+        "Suivez les étapes sans vous précipiter.",
+        "Vérifiez, corrigez et sauvegardez."
+      ],
+      "example": "Demandez un retour à une personne et appliquez deux améliorations.",
+      "exercise": "Demandez un retour à une personne et appliquez deux améliorations.",
+      "questions": [
+        {
+          "q": "Quel est le meilleur premier réflexe ?",
+          "opts": [
+            "Se précipiter",
+            "Définir l’objectif et préparer le travail",
+            "Copier sans comprendre"
+          ],
+          "a": 1,
+          "why": "La préparation évite des erreurs et clarifie le résultat attendu."
+        },
+        {
+          "q": "Que faire après une première réalisation ?",
+          "opts": [
+            "Vérifier et améliorer",
+            "Publier sans contrôle",
+            "Supprimer les originaux"
+          ],
+          "a": 0,
+          "why": "Le contrôle qualité est indispensable."
+        },
+        {
+          "q": "Comment progresser ?",
+          "opts": [
+            "Pratiquer et tenir compte des retours",
+            "Ne jamais essayer",
+            "Ignorer les erreurs"
+          ],
+          "a": 0,
+          "why": "La pratique et les retours font progresser."
+        }
+      ]
+    },
+    {
+      "title": "Leçon 8 — Travailler avec un client",
+      "content": "Confirmez par écrit le besoin, le livrable, le prix, le délai, les révisions et les droits d’utilisation.",
+      "steps": [
+        "Définissez le résultat attendu.",
+        "Préparez le matériel et les informations.",
+        "Suivez les étapes sans vous précipiter.",
+        "Vérifiez, corrigez et sauvegardez."
+      ],
+      "example": "Rédigez un message de prise de brief et un devis simple.",
+      "exercise": "Rédigez un message de prise de brief et un devis simple.",
+      "questions": [
+        {
+          "q": "Quel est le meilleur premier réflexe ?",
+          "opts": [
+            "Se précipiter",
+            "Définir l’objectif et préparer le travail",
+            "Copier sans comprendre"
+          ],
+          "a": 1,
+          "why": "La préparation évite des erreurs et clarifie le résultat attendu."
+        },
+        {
+          "q": "Que faire après une première réalisation ?",
+          "opts": [
+            "Vérifier et améliorer",
+            "Publier sans contrôle",
+            "Supprimer les originaux"
+          ],
+          "a": 0,
+          "why": "Le contrôle qualité est indispensable."
+        },
+        {
+          "q": "Comment progresser ?",
+          "opts": [
+            "Pratiquer et tenir compte des retours",
+            "Ne jamais essayer",
+            "Ignorer les erreurs"
+          ],
+          "a": 0,
+          "why": "La pratique et les retours font progresser."
+        }
+      ]
+    },
+    {
+      "title": "Leçon 9 — Publier et mesurer",
+      "content": "Choisissez le bon format, respectez les règles et analysez les retours sans acheter de faux abonnés.",
+      "steps": [
+        "Définissez le résultat attendu.",
+        "Préparez le matériel et les informations.",
+        "Suivez les étapes sans vous précipiter.",
+        "Vérifiez, corrigez et sauvegardez."
+      ],
+      "example": "Simulez une publication et notez les indicateurs utiles.",
+      "exercise": "Simulez une publication et notez les indicateurs utiles.",
+      "questions": [
+        {
+          "q": "Quel est le meilleur premier réflexe ?",
+          "opts": [
+            "Se précipiter",
+            "Définir l’objectif et préparer le travail",
+            "Copier sans comprendre"
+          ],
+          "a": 1,
+          "why": "La préparation évite des erreurs et clarifie le résultat attendu."
+        },
+        {
+          "q": "Que faire après une première réalisation ?",
+          "opts": [
+            "Vérifier et améliorer",
+            "Publier sans contrôle",
+            "Supprimer les originaux"
+          ],
+          "a": 0,
+          "why": "Le contrôle qualité est indispensable."
+        },
+        {
+          "q": "Comment progresser ?",
+          "opts": [
+            "Pratiquer et tenir compte des retours",
+            "Ne jamais essayer",
+            "Ignorer les erreurs"
+          ],
+          "a": 0,
+          "why": "La pratique et les retours font progresser."
+        }
+      ]
+    },
+    {
+      "title": "Leçon 10 — Bilan et évaluation",
+      "content": "Révisez les notions, reconnaissez vos limites et construisez un portfolio. Les revenus ne sont jamais garantis.",
+      "steps": [
+        "Définissez le résultat attendu.",
+        "Préparez le matériel et les informations.",
+        "Suivez les étapes sans vous précipiter.",
+        "Vérifiez, corrigez et sauvegardez."
+      ],
+      "example": "Présentez votre projet en deux minutes et listez trois compétences à renforcer.",
+      "exercise": "Présentez votre projet en deux minutes et listez trois compétences à renforcer.",
+      "questions": [
+        {
+          "q": "Quel est le meilleur premier réflexe ?",
+          "opts": [
+            "Se précipiter",
+            "Définir l’objectif et préparer le travail",
+            "Copier sans comprendre"
+          ],
+          "a": 1,
+          "why": "La préparation évite des erreurs et clarifie le résultat attendu."
+        },
+        {
+          "q": "Que faire après une première réalisation ?",
+          "opts": [
+            "Vérifier et améliorer",
+            "Publier sans contrôle",
+            "Supprimer les originaux"
+          ],
+          "a": 0,
+          "why": "Le contrôle qualité est indispensable."
+        },
+        {
+          "q": "Comment progresser ?",
+          "opts": [
+            "Pratiquer et tenir compte des retours",
+            "Ne jamais essayer",
+            "Ignorer les erreurs"
+          ],
+          "a": 0,
+          "why": "La pratique et les retours font progresser."
+        }
+      ]
+    }
+  ]
+        }
