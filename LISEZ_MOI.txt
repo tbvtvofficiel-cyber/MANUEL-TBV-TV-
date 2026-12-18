@@ -1,0 +1,11 @@
+CENTRE D'ADORATION DU CONGO — TABERNACLE DE GLOIRE
+Prototype de plateforme web en français.
+
+Fichiers:
+- index.html : page complète à tester ou publier.
+- index_partie_1.txt, index_partie_2.txt, index_partie_3.txt : code découpé en trois parties consécutives pour copier-coller. Pour reconstruire index.html, coller les trois parties dans l'ordre, sans ajouter de texte entre elles.
+
+Fonctions de démonstration: navigation, répertoire de pasteurs extensible avec ajout de photo, ajout d'églises et d'activités, publications simples, espaces jeunesse/familles/prière/aide, lien live et paramètres locaux.
+
+LIMITES IMPORTANTES:
+Cette version est un prototype front-end: données sauvegardées dans le navigateur de cet appareil via localStorage, pas partagées avec d'autres visiteurs. Pas de vraie connexion Gmail/téléphone, mots de passe, base de données, commentaires en temps réel, audio/vidéo, modération ou diffusion live intégrée. Ces fonctions nécessitent un backend sécurisé, une base de données et les autorisations/API de YouTube/Facebook. Les noms de pasteurs issus de l'affiche sont des entrées de départ à confirmer avec l'église.
